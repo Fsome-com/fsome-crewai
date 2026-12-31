@@ -16,7 +16,7 @@ classifiers = ["Programming Language :: Python :: 3", "Intended Audience :: Deve
 dependencies = ["crewai>=1.0,<2", "httpx>=0.27,<1", "pydantic>=2.7,<3"]
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = ["pytest>=8", "jsonschema>=4"]
 
 [project.urls]
 Homepage = "https://fsome.com"
